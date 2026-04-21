@@ -1,0 +1,551 @@
+Student_Name,Company,Domain,Package_LPA,Year,Location
+Ritika Singh,Capgemini,Data Science,24.3,2024,Pune
+Rahul Mehta,Accenture,Data Science,7.08,2022,Mumbai
+Pooja Agarwal,HCL,Software Engineering,22.11,2024,Hyderabad
+Ankit Singh,Google,Cyber Security,20.09,2024,Mumbai
+Aditya Kapoor,HCL,Data Science,19.96,2022,Pune
+Priya Bansal,Accenture,Cyber Security,21.59,2022,Delhi
+Deepak Verma,Cognizant,Data Science,19.74,2024,Mumbai
+Rahul Gupta,Google,Web Development,16.78,2023,Mumbai
+Sneha Agarwal,HCL,AI/ML,5.89,2024,Delhi
+Kavita Tiwari,Capgemini,Data Science,3.72,2024,Hyderabad
+Rahul Kapoor,Wipro,Cyber Security,23.26,2024,Delhi
+Sneha Kapoor,TCS,Web Development,16.57,2024,Mumbai
+Deepak Agarwal,Wipro,Data Science,20.52,2022,Hyderabad
+Shreya Bansal,Accenture,Software Engineering,13.59,2024,Hyderabad
+Vikas Sharma,Infosys,AI/ML,5.58,2023,Delhi
+Komal Kumar,TCS,Data Science,5.75,2022,Mumbai
+Simran Srivastava,Microsoft,Web Development,18.08,2023,Pune
+Arjun Mehta,Capgemini,Software Engineering,12.47,2023,Mumbai
+Ankit Jain,Microsoft,Web Development,7.41,2023,Bangalore
+Komal Patel,Google,Web Development,13.82,2023,Pune
+Neha Gupta,TCS,Software Engineering,4.41,2022,Hyderabad
+Nikita Singh,Microsoft,Web Development,15.8,2022,Pune
+Sakshi Mishra,Microsoft,Software Engineering,8.92,2023,Hyderabad
+Vivek Mehta,HCL,Data Science,20.55,2023,Hyderabad
+Harsh Verma,Wipro,Software Engineering,9.83,2022,Pune
+Yash Saxena,HCL,Software Engineering,13.01,2022,Hyderabad
+Saurabh Singh,TCS,AI/ML,3.26,2022,Hyderabad
+Varun Pandey,TCS,Software Engineering,4.59,2024,Bangalore
+Priya Kapoor,Accenture,Software Engineering,11.63,2024,Mumbai
+Kiran Tiwari,HCL,Data Science,13.56,2024,Mumbai
+Tanya Mishra,Amazon,AI/ML,16.2,2023,Bangalore
+Anjali Jain,Wipro,Cyber Security,9.42,2024,Pune
+Simran Gupta,TCS,Data Science,18.29,2023,Delhi
+Amit Agarwal,Accenture,Data Science,21.92,2023,Delhi
+Komal Chauhan,HCL,Cyber Security,20.16,2024,Delhi
+Priya Agarwal,Wipro,Software Engineering,3.87,2023,Bangalore
+Nitin Singh,HCL,Web Development,13.57,2024,Bangalore
+Nikita Mehta,Microsoft,AI/ML,5.31,2024,Hyderabad
+Shreya Mishra,Accenture,Web Development,8.32,2022,Delhi
+Rohit Mishra,Wipro,Cyber Security,24.71,2024,Pune
+Sakshi Jain,Cognizant,Data Science,6.13,2022,Pune
+Aditya Mehta,Google,Data Science,13.98,2024,Delhi
+Simran Gupta,Google,AI/ML,16.6,2024,Delhi
+Vivek Kumar,Wipro,Data Science,18.45,2022,Delhi
+Saurabh Agarwal,HCL,Data Science,15.31,2022,Bangalore
+Rohit Saxena,Accenture,AI/ML,3.21,2024,Bangalore
+Nikita Mehta,Google,AI/ML,10.18,2023,Bangalore
+Varun Kapoor,Accenture,Cyber Security,14.39,2022,Mumbai
+Pooja Patel,Google,Data Science,4.93,2023,Pune
+Payal Verma,Microsoft,Data Science,10.71,2023,Pune
+Pooja Verma,HCL,Cyber Security,3.73,2023,Hyderabad
+Harsh Patel,Microsoft,Software Engineering,4.73,2022,Bangalore
+Nikita Mehta,Google,Software Engineering,11.73,2023,Mumbai
+Priya Jain,Cognizant,Software Engineering,5.92,2022,Mumbai
+Varun Bansal,Cognizant,Cyber Security,15.49,2023,Pune
+Tanya Patel,Microsoft,Data Science,18.17,2024,Bangalore
+Sneha Joshi,Cognizant,Cyber Security,20.61,2024,Hyderabad
+Nikita Saxena,Google,Cyber Security,7.4,2022,Bangalore
+Ankit Mehta,Wipro,Software Engineering,6.68,2024,Delhi
+Ankit Agarwal,Microsoft,Web Development,5.3,2024,Bangalore
+Yash Kapoor,Infosys,Data Science,17.0,2023,Delhi
+Saurabh Mehta,HCL,Software Engineering,18.54,2022,Delhi
+Yash Bansal,Cognizant,Web Development,3.69,2023,Hyderabad
+Deepak Bansal,Cognizant,Web Development,23.6,2023,Pune
+Nikita Mishra,TCS,AI/ML,4.14,2023,Bangalore
+Pooja Yadav,Amazon,Data Science,14.91,2023,Delhi
+Kavita Joshi,Microsoft,Web Development,18.6,2023,Bangalore
+Priya Verma,Capgemini,Software Engineering,22.16,2023,Pune
+Nitin Singh,Cognizant,AI/ML,18.71,2023,Pune
+Ankit Kumar,HCL,Data Science,20.64,2022,Mumbai
+Harsh Srivastava,Infosys,Cyber Security,10.47,2024,Pune
+Vivek Gupta,Cognizant,Software Engineering,20.93,2023,Hyderabad
+Nikita Pandey,Infosys,Web Development,4.76,2023,Delhi
+Vivek Saxena,Google,Web Development,22.69,2023,Mumbai
+Kavita Mehta,Google,Software Engineering,15.05,2023,Hyderabad
+Saurabh Sharma,Amazon,Web Development,20.98,2023,Bangalore
+Aditya Singh,Wipro,AI/ML,12.95,2023,Delhi
+Aditya Kapoor,Capgemini,Data Science,17.16,2024,Pune
+Komal Mehta,TCS,AI/ML,14.58,2024,Delhi
+Komal Patel,Amazon,Web Development,19.09,2023,Bangalore
+Neha Chauhan,Accenture,Cyber Security,4.8,2024,Mumbai
+Deepak Kumar,TCS,Data Science,4.33,2022,Mumbai
+Shreya Sharma,Microsoft,Data Science,8.44,2023,Mumbai
+Yash Mehta,HCL,Software Engineering,6.51,2022,Pune
+Kavita Kumar,Accenture,Software Engineering,22.18,2022,Hyderabad
+Kavita Singh,Accenture,Cyber Security,7.82,2023,Hyderabad
+Nitin Chauhan,Amazon,Data Science,24.47,2024,Delhi
+Payal Malhotra,Wipro,Cyber Security,10.41,2022,Pune
+Vivek Jain,Amazon,Software Engineering,7.01,2023,Mumbai
+Ankit Mishra,Microsoft,Software Engineering,20.37,2022,Mumbai
+Komal Kumar,Cognizant,Data Science,17.49,2022,Bangalore
+Saurabh Malhotra,Cognizant,AI/ML,13.96,2022,Bangalore
+Varun Sharma,Wipro,Web Development,15.22,2022,Mumbai
+Vivek Patel,Microsoft,Software Engineering,18.82,2024,Mumbai
+Manish Sharma,Wipro,Software Engineering,8.03,2022,Pune
+Neha Mishra,Infosys,AI/ML,24.92,2022,Hyderabad
+Tanya Chauhan,Cognizant,AI/ML,24.45,2022,Bangalore
+Pooja Verma,Accenture,Cyber Security,17.31,2024,Hyderabad
+Pooja Bansal,Capgemini,Cyber Security,7.39,2022,Pune
+Priya Gupta,HCL,Web Development,17.97,2022,Mumbai
+Yash Joshi,Microsoft,Web Development,4.59,2024,Hyderabad
+Payal Gupta,TCS,Data Science,3.67,2024,Mumbai
+Komal Kapoor,Wipro,Cyber Security,8.67,2024,Mumbai
+Komal Yadav,HCL,Software Engineering,13.18,2022,Delhi
+Ankit Joshi,TCS,Cyber Security,22.1,2024,Hyderabad
+Saurabh Kumar,HCL,Software Engineering,19.0,2024,Hyderabad
+Vikas Malhotra,Capgemini,AI/ML,19.34,2022,Mumbai
+Nitin Tiwari,TCS,Cyber Security,12.36,2024,Pune
+Deepak Jain,Amazon,AI/ML,10.61,2022,Delhi
+Varun Kapoor,Google,Web Development,11.16,2023,Mumbai
+Komal Jain,Amazon,Web Development,24.73,2024,Bangalore
+Simran Chauhan,Cognizant,Data Science,3.88,2023,Bangalore
+Nikita Mishra,Google,Cyber Security,22.07,2022,Delhi
+Shreya Malhotra,Amazon,AI/ML,15.73,2024,Pune
+Shreya Singh,Google,Software Engineering,12.65,2022,Mumbai
+Pooja Agarwal,Google,Web Development,18.96,2023,Hyderabad
+Priya Patel,Accenture,Web Development,13.71,2022,Delhi
+Rahul Bansal,Wipro,Software Engineering,22.22,2024,Pune
+Saurabh Agarwal,Wipro,AI/ML,22.82,2024,Hyderabad
+Anjali Agarwal,Accenture,AI/ML,12.28,2023,Bangalore
+Rahul Gupta,HCL,Cyber Security,9.09,2022,Bangalore
+Simran Verma,Infosys,Cyber Security,16.03,2024,Hyderabad
+Pooja Gupta,HCL,Data Science,23.07,2023,Delhi
+Tanya Verma,TCS,Web Development,7.63,2024,Bangalore
+Nitin Patel,TCS,Cyber Security,16.71,2024,Mumbai
+Priya Malhotra,Google,AI/ML,16.89,2022,Hyderabad
+Pooja Mehta,Amazon,Software Engineering,19.13,2024,Hyderabad
+Aditya Joshi,Amazon,AI/ML,5.89,2022,Bangalore
+Sneha Kapoor,Wipro,Web Development,18.75,2024,Delhi
+Ankit Bansal,Microsoft,AI/ML,23.0,2023,Mumbai
+Anjali Joshi,HCL,Data Science,6.95,2024,Delhi
+Pooja Joshi,Cognizant,Web Development,8.23,2022,Pune
+Harsh Srivastava,Capgemini,Software Engineering,24.37,2022,Pune
+Sneha Singh,Amazon,Data Science,6.98,2023,Bangalore
+Neha Srivastava,Capgemini,Web Development,21.8,2024,Bangalore
+Sakshi Srivastava,Google,Software Engineering,13.83,2024,Bangalore
+Deepak Saxena,Capgemini,Data Science,8.44,2023,Pune
+Nitin Verma,Cognizant,Data Science,22.16,2024,Delhi
+Aditya Singh,Accenture,Web Development,12.8,2024,Delhi
+Amit Pandey,Cognizant,Cyber Security,14.33,2022,Bangalore
+Yash Patel,Capgemini,Data Science,10.9,2024,Mumbai
+Harsh Singh,Cognizant,Data Science,16.04,2024,Delhi
+Pooja Jain,Infosys,Software Engineering,6.6,2023,Pune
+Sneha Kapoor,Google,AI/ML,11.6,2023,Hyderabad
+Shreya Yadav,HCL,Web Development,24.33,2022,Hyderabad
+Deepak Kumar,Accenture,Web Development,8.68,2024,Hyderabad
+Vikas Saxena,Amazon,Cyber Security,17.45,2024,Mumbai
+Pooja Gupta,TCS,Cyber Security,10.15,2024,Bangalore
+Shreya Kapoor,HCL,Web Development,20.02,2022,Pune
+Neha Verma,TCS,Cyber Security,5.88,2022,Mumbai
+Ritika Kapoor,Google,Software Engineering,24.34,2023,Pune
+Payal Sharma,Accenture,Web Development,12.98,2022,Pune
+Priya Agarwal,Wipro,Cyber Security,8.19,2024,Bangalore
+Rohit Srivastava,Amazon,Web Development,4.62,2024,Hyderabad
+Manish Joshi,Infosys,AI/ML,6.73,2022,Bangalore
+Sneha Pandey,Wipro,Data Science,14.44,2024,Mumbai
+Tanya Verma,Google,Web Development,10.41,2024,Mumbai
+Rohit Pandey,HCL,Data Science,21.24,2022,Mumbai
+Rahul Pandey,Infosys,Cyber Security,12.48,2022,Bangalore
+Vikas Saxena,Cognizant,Data Science,8.47,2024,Pune
+Kiran Srivastava,Capgemini,Web Development,16.58,2024,Pune
+Simran Kapoor,Infosys,AI/ML,18.55,2024,Delhi
+Aditya Joshi,Google,Cyber Security,6.67,2023,Mumbai
+Ankit Jain,Microsoft,Web Development,6.69,2023,Pune
+Kiran Jain,Capgemini,Cyber Security,3.81,2023,Delhi
+Amit Bansal,TCS,Software Engineering,19.2,2022,Pune
+Yash Kapoor,Amazon,Data Science,17.6,2023,Mumbai
+Amit Patel,TCS,Software Engineering,13.44,2022,Hyderabad
+Amit Verma,Infosys,Web Development,21.57,2022,Mumbai
+Anjali Joshi,TCS,AI/ML,20.72,2023,Bangalore
+Kavita Malhotra,Google,Cyber Security,15.88,2023,Pune
+Rohit Verma,Cognizant,Data Science,22.1,2023,Pune
+Kavita Gupta,HCL,Cyber Security,7.53,2024,Bangalore
+Nitin Kumar,Amazon,Web Development,5.46,2023,Bangalore
+Priya Tiwari,TCS,Cyber Security,8.93,2024,Hyderabad
+Priya Agarwal,TCS,Data Science,4.26,2022,Pune
+Nikita Singh,Infosys,Web Development,14.69,2024,Pune
+Tanya Bansal,HCL,Cyber Security,23.61,2023,Hyderabad
+Pooja Bansal,Wipro,AI/ML,3.87,2022,Delhi
+Vivek Verma,TCS,Web Development,5.69,2022,Hyderabad
+Vivek Gupta,Google,Web Development,12.95,2022,Mumbai
+Deepak Bansal,Microsoft,AI/ML,23.55,2024,Pune
+Anjali Malhotra,Amazon,Software Engineering,9.96,2023,Bangalore
+Arjun Mehta,TCS,Data Science,14.16,2022,Mumbai
+Sneha Patel,Google,Software Engineering,3.91,2022,Pune
+Pooja Mehta,Google,Cyber Security,6.26,2022,Hyderabad
+Nikita Yadav,Amazon,AI/ML,24.71,2024,Mumbai
+Aditya Chauhan,Wipro,Software Engineering,24.23,2024,Pune
+Shreya Patel,Google,Web Development,3.11,2023,Delhi
+Varun Gupta,Microsoft,Cyber Security,23.94,2024,Delhi
+Rahul Saxena,Google,Cyber Security,17.06,2022,Bangalore
+Vivek Bansal,Google,Software Engineering,22.09,2023,Pune
+Neha Gupta,Google,Software Engineering,13.0,2022,Delhi
+Saurabh Jain,Cognizant,AI/ML,14.34,2022,Hyderabad
+Kavita Mehta,Cognizant,Data Science,13.75,2024,Pune
+Ankit Mishra,Wipro,Software Engineering,17.67,2023,Hyderabad
+Tanya Gupta,TCS,Software Engineering,6.07,2024,Hyderabad
+Tanya Agarwal,Google,Web Development,3.66,2024,Delhi
+Sakshi Chauhan,HCL,Cyber Security,9.77,2023,Pune
+Rohit Saxena,TCS,Data Science,18.5,2022,Mumbai
+Payal Kapoor,Wipro,Web Development,7.44,2022,Delhi
+Simran Chauhan,Accenture,AI/ML,17.82,2023,Delhi
+Vivek Malhotra,TCS,AI/ML,24.34,2022,Pune
+Rahul Kapoor,TCS,Software Engineering,5.07,2023,Pune
+Kiran Singh,Capgemini,Software Engineering,17.8,2023,Hyderabad
+Tanya Yadav,Infosys,AI/ML,12.76,2024,Pune
+Vikas Singh,Capgemini,Software Engineering,22.1,2023,Hyderabad
+Tanya Singh,Microsoft,Data Science,6.9,2024,Delhi
+Yash Kapoor,Cognizant,Software Engineering,18.24,2022,Bangalore
+Ankit Mehta,Cognizant,Cyber Security,21.44,2022,Mumbai
+Kiran Tiwari,Infosys,Software Engineering,23.78,2022,Delhi
+Sneha Patel,Amazon,Web Development,18.03,2022,Pune
+Sneha Mehta,Amazon,Data Science,13.94,2024,Mumbai
+Kavita Joshi,Wipro,Web Development,16.59,2022,Bangalore
+Vikas Verma,Infosys,Web Development,22.12,2023,Bangalore
+Priya Srivastava,TCS,Cyber Security,15.55,2023,Hyderabad
+Payal Mehta,Amazon,Data Science,3.67,2023,Mumbai
+Amit Sharma,Google,Data Science,23.48,2024,Hyderabad
+Arjun Yadav,HCL,Data Science,18.17,2022,Delhi
+Ritika Mehta,TCS,Data Science,17.88,2022,Mumbai
+Rohit Saxena,Microsoft,Data Science,7.74,2022,Delhi
+Saurabh Srivastava,Google,Cyber Security,17.5,2024,Hyderabad
+Saurabh Sharma,Google,Software Engineering,11.67,2023,Mumbai
+Neha Gupta,Infosys,Web Development,17.33,2023,Hyderabad
+Tanya Yadav,Wipro,Data Science,5.35,2022,Mumbai
+Saurabh Verma,Microsoft,Software Engineering,17.47,2023,Hyderabad
+Payal Mishra,Amazon,Software Engineering,24.99,2023,Bangalore
+Anjali Kapoor,Infosys,Web Development,4.06,2024,Hyderabad
+Ankit Srivastava,Amazon,Cyber Security,24.5,2024,Bangalore
+Ankit Verma,Infosys,AI/ML,11.95,2024,Hyderabad
+Kiran Mishra,Infosys,AI/ML,22.16,2024,Mumbai
+Tanya Verma,Infosys,Software Engineering,20.21,2022,Mumbai
+Tanya Mishra,Wipro,Web Development,15.47,2024,Mumbai
+Sneha Agarwal,Infosys,AI/ML,19.25,2023,Pune
+Aditya Singh,Accenture,Software Engineering,22.33,2022,Delhi
+Sakshi Kapoor,HCL,Cyber Security,11.89,2023,Mumbai
+Tanya Srivastava,Amazon,AI/ML,10.19,2023,Bangalore
+Vivek Yadav,TCS,Software Engineering,17.69,2023,Mumbai
+Varun Agarwal,Capgemini,Software Engineering,20.77,2024,Pune
+Nitin Kumar,Microsoft,Data Science,19.77,2024,Bangalore
+Harsh Kumar,Cognizant,Cyber Security,20.55,2022,Pune
+Tanya Srivastava,Wipro,Data Science,12.58,2022,Bangalore
+Rahul Kumar,TCS,Web Development,20.99,2024,Hyderabad
+Yash Patel,Google,Data Science,5.64,2023,Delhi
+Harsh Srivastava,Accenture,Data Science,14.98,2022,Delhi
+Harsh Agarwal,Cognizant,AI/ML,3.13,2024,Pune
+Vikas Kumar,Capgemini,Software Engineering,10.14,2024,Delhi
+Harsh Singh,TCS,Cyber Security,11.06,2024,Pune
+Nikita Verma,Cognizant,Data Science,11.72,2023,Pune
+Nitin Joshi,TCS,Cyber Security,18.3,2024,Pune
+Pooja Jain,Accenture,Data Science,11.55,2024,Delhi
+Payal Saxena,Capgemini,Web Development,12.87,2024,Pune
+Sakshi Chauhan,Google,Data Science,8.23,2024,Delhi
+Payal Agarwal,Infosys,AI/ML,11.21,2022,Pune
+Pooja Sharma,Amazon,Software Engineering,8.0,2022,Mumbai
+Aditya Jain,Google,Web Development,4.61,2024,Pune
+Nikita Patel,Infosys,Data Science,16.28,2023,Bangalore
+Vikas Gupta,Wipro,Cyber Security,17.7,2022,Pune
+Komal Mehta,HCL,Web Development,16.63,2024,Hyderabad
+Sakshi Malhotra,Microsoft,Web Development,13.2,2022,Pune
+Nikita Kapoor,Microsoft,Data Science,11.36,2022,Bangalore
+Arjun Sharma,Amazon,Web Development,21.99,2023,Bangalore
+Neha Mehta,Capgemini,Cyber Security,14.42,2024,Delhi
+Rohit Bansal,Accenture,Web Development,13.54,2024,Mumbai
+Vikas Verma,Capgemini,Cyber Security,3.56,2023,Pune
+Neha Tiwari,Accenture,Data Science,10.51,2023,Delhi
+Deepak Mishra,Capgemini,Software Engineering,11.36,2024,Mumbai
+Yash Patel,HCL,Web Development,11.77,2024,Pune
+Deepak Tiwari,Wipro,Software Engineering,15.76,2023,Hyderabad
+Kavita Singh,Wipro,Cyber Security,14.74,2022,Pune
+Nikita Bansal,Infosys,Web Development,16.37,2022,Bangalore
+Sneha Mehta,Cognizant,AI/ML,19.83,2023,Bangalore
+Amit Srivastava,Wipro,Software Engineering,20.89,2022,Hyderabad
+Rahul Malhotra,Wipro,Web Development,18.8,2023,Delhi
+Varun Kapoor,Google,Software Engineering,24.02,2022,Mumbai
+Aditya Jain,Google,Web Development,3.4,2022,Pune
+Sakshi Srivastava,Infosys,Data Science,7.31,2024,Bangalore
+Priya Patel,Cognizant,Software Engineering,3.17,2024,Delhi
+Vivek Patel,Amazon,AI/ML,17.24,2022,Hyderabad
+Aditya Singh,Google,AI/ML,22.76,2022,Bangalore
+Yash Chauhan,Amazon,Cyber Security,8.36,2024,Hyderabad
+Kavita Chauhan,TCS,Web Development,23.39,2024,Pune
+Aditya Srivastava,Google,Software Engineering,4.33,2024,Mumbai
+Arjun Pandey,HCL,Cyber Security,23.56,2023,Bangalore
+Simran Chauhan,Cognizant,Software Engineering,10.74,2022,Bangalore
+Saurabh Yadav,Infosys,Web Development,5.23,2024,Pune
+Sneha Srivastava,TCS,AI/ML,13.69,2022,Delhi
+Aditya Pandey,Cognizant,Data Science,8.65,2023,Mumbai
+Aditya Kumar,HCL,AI/ML,9.27,2023,Bangalore
+Vivek Bansal,Cognizant,Cyber Security,9.76,2024,Mumbai
+Kiran Pandey,HCL,Data Science,20.67,2023,Bangalore
+Saurabh Sharma,HCL,Cyber Security,14.86,2022,Mumbai
+Kiran Chauhan,Amazon,Web Development,9.85,2024,Hyderabad
+Sneha Srivastava,Capgemini,Data Science,16.43,2022,Bangalore
+Harsh Bansal,TCS,Cyber Security,18.76,2022,Mumbai
+Vivek Patel,Cognizant,Web Development,9.0,2023,Delhi
+Shreya Saxena,Accenture,AI/ML,12.1,2023,Hyderabad
+Shreya Jain,TCS,Web Development,5.68,2023,Hyderabad
+Kavita Joshi,Capgemini,Software Engineering,6.99,2023,Delhi
+Harsh Kumar,TCS,Web Development,17.98,2023,Mumbai
+Aditya Gupta,Wipro,Web Development,6.99,2024,Pune
+Kiran Malhotra,Accenture,Software Engineering,14.55,2022,Delhi
+Aditya Tiwari,Capgemini,Cyber Security,18.6,2022,Mumbai
+Arjun Gupta,Amazon,Cyber Security,5.35,2022,Delhi
+Payal Agarwal,Cognizant,Web Development,15.48,2022,Delhi
+Aditya Chauhan,Microsoft,Software Engineering,8.64,2023,Bangalore
+Pooja Jain,Capgemini,Software Engineering,24.18,2022,Mumbai
+Ankit Sharma,Infosys,AI/ML,13.64,2024,Pune
+Amit Agarwal,Cognizant,Cyber Security,20.73,2024,Bangalore
+Manish Tiwari,Capgemini,Data Science,15.1,2022,Delhi
+Nitin Gupta,Wipro,Cyber Security,3.96,2022,Delhi
+Shreya Srivastava,Microsoft,Cyber Security,16.93,2024,Delhi
+Tanya Bansal,Wipro,AI/ML,23.93,2024,Mumbai
+Sneha Pandey,Microsoft,Data Science,16.24,2023,Mumbai
+Manish Pandey,Infosys,AI/ML,21.02,2024,Bangalore
+Pooja Yadav,Cognizant,Data Science,22.45,2023,Pune
+Ritika Sharma,Amazon,Web Development,8.02,2023,Bangalore
+Tanya Singh,Wipro,Data Science,7.66,2023,Hyderabad
+Komal Srivastava,Wipro,AI/ML,16.44,2023,Delhi
+Pooja Kumar,HCL,Cyber Security,12.04,2023,Delhi
+Harsh Malhotra,Microsoft,Data Science,21.48,2022,Delhi
+Shreya Verma,Google,Data Science,22.8,2024,Bangalore
+Saurabh Agarwal,Cognizant,Software Engineering,10.78,2023,Bangalore
+Varun Singh,Microsoft,Cyber Security,8.21,2024,Delhi
+Shreya Yadav,HCL,Web Development,20.17,2024,Bangalore
+Harsh Saxena,TCS,AI/ML,9.05,2023,Mumbai
+Aditya Malhotra,Microsoft,Web Development,21.1,2022,Mumbai
+Saurabh Tiwari,Amazon,Cyber Security,12.32,2023,Bangalore
+Arjun Saxena,Cognizant,Data Science,17.69,2022,Delhi
+Vivek Malhotra,HCL,Data Science,5.1,2024,Bangalore
+Deepak Kapoor,TCS,Cyber Security,16.72,2022,Bangalore
+Shreya Kumar,Accenture,Data Science,12.94,2022,Bangalore
+Yash Joshi,HCL,Data Science,15.91,2022,Hyderabad
+Shreya Mehta,Accenture,Data Science,6.7,2024,Mumbai
+Komal Agarwal,Cognizant,AI/ML,19.21,2024,Pune
+Payal Mehta,Wipro,AI/ML,21.98,2022,Pune
+Komal Malhotra,HCL,Software Engineering,7.77,2022,Hyderabad
+Manish Agarwal,Infosys,Web Development,5.11,2023,Bangalore
+Vikas Saxena,Accenture,Cyber Security,3.52,2022,Hyderabad
+Priya Chauhan,Amazon,Cyber Security,17.12,2023,Hyderabad
+Pooja Mehta,Infosys,Cyber Security,16.36,2022,Delhi
+Arjun Patel,Capgemini,Software Engineering,15.03,2023,Mumbai
+Tanya Kapoor,Capgemini,AI/ML,8.1,2024,Pune
+Priya Yadav,TCS,Software Engineering,11.6,2022,Bangalore
+Ankit Agarwal,Wipro,Cyber Security,16.08,2022,Pune
+Nikita Yadav,Cognizant,Web Development,13.93,2022,Pune
+Simran Jain,HCL,Data Science,24.73,2022,Mumbai
+Priya Srivastava,Google,AI/ML,6.0,2023,Pune
+Deepak Patel,Amazon,AI/ML,18.29,2022,Pune
+Saurabh Saxena,Accenture,Software Engineering,11.9,2024,Hyderabad
+Deepak Verma,Cognizant,AI/ML,12.42,2024,Mumbai
+Sneha Srivastava,Infosys,Cyber Security,18.79,2022,Delhi
+Nikita Bansal,Capgemini,Cyber Security,18.23,2024,Bangalore
+Simran Sharma,Amazon,Software Engineering,24.81,2022,Pune
+Nitin Bansal,Google,Cyber Security,5.82,2022,Bangalore
+Nikita Joshi,HCL,Web Development,5.29,2024,Delhi
+Rahul Mishra,TCS,Software Engineering,18.94,2022,Bangalore
+Kiran Pandey,Google,Web Development,15.72,2024,Delhi
+Nitin Srivastava,Amazon,Data Science,9.03,2023,Hyderabad
+Saurabh Kapoor,Google,Web Development,4.75,2022,Pune
+Harsh Tiwari,Amazon,Data Science,4.88,2023,Delhi
+Tanya Agarwal,Amazon,Data Science,22.67,2024,Bangalore
+Manish Agarwal,Microsoft,Web Development,7.22,2023,Pune
+Vikas Srivastava,Accenture,Software Engineering,10.11,2023,Hyderabad
+Manish Sharma,Capgemini,Cyber Security,7.99,2024,Pune
+Nikita Patel,Microsoft,Cyber Security,10.81,2023,Delhi
+Aditya Pandey,HCL,Data Science,4.53,2023,Hyderabad
+Yash Kumar,Microsoft,Data Science,14.42,2024,Bangalore
+Payal Saxena,Wipro,Software Engineering,4.49,2023,Hyderabad
+Varun Yadav,Wipro,AI/ML,20.61,2024,Hyderabad
+Vivek Kapoor,Capgemini,Web Development,8.14,2023,Mumbai
+Rahul Pandey,Google,Data Science,14.88,2024,Hyderabad
+Anjali Bansal,Accenture,Cyber Security,22.36,2024,Hyderabad
+Aditya Sharma,Capgemini,Software Engineering,17.32,2023,Pune
+Priya Srivastava,Amazon,Web Development,14.73,2023,Bangalore
+Ankit Saxena,Infosys,Software Engineering,10.14,2023,Pune
+Rohit Verma,Accenture,Web Development,10.33,2022,Pune
+Vikas Pandey,Accenture,Web Development,17.73,2022,Delhi
+Arjun Jain,Amazon,Data Science,24.87,2022,Pune
+Shreya Patel,Amazon,Software Engineering,17.56,2024,Mumbai
+Arjun Pandey,TCS,Software Engineering,15.27,2023,Mumbai
+Vikas Srivastava,Capgemini,Cyber Security,19.07,2024,Delhi
+Vikas Gupta,Amazon,Cyber Security,13.23,2022,Bangalore
+Manish Sharma,Wipro,Data Science,4.32,2023,Bangalore
+Yash Kapoor,HCL,Data Science,15.37,2024,Pune
+Amit Mishra,Infosys,AI/ML,24.07,2023,Pune
+Pooja Gupta,Capgemini,Cyber Security,6.86,2024,Pune
+Komal Verma,Cognizant,Web Development,18.18,2023,Bangalore
+Komal Sharma,Wipro,Software Engineering,7.42,2022,Hyderabad
+Pooja Jain,Google,Data Science,14.79,2022,Mumbai
+Payal Sharma,Amazon,Software Engineering,5.13,2023,Hyderabad
+Vivek Yadav,Cognizant,Software Engineering,12.91,2024,Hyderabad
+Pooja Yadav,Amazon,AI/ML,19.64,2022,Bangalore
+Manish Singh,Accenture,Cyber Security,10.65,2022,Hyderabad
+Anjali Jain,Wipro,Data Science,17.63,2022,Delhi
+Shreya Mehta,Accenture,Software Engineering,20.5,2023,Pune
+Komal Mishra,TCS,Data Science,23.4,2023,Delhi
+Rohit Tiwari,Accenture,Web Development,8.16,2024,Mumbai
+Vivek Singh,TCS,AI/ML,11.78,2024,Pune
+Komal Kumar,TCS,Web Development,6.35,2024,Hyderabad
+Kiran Singh,Cognizant,Data Science,24.83,2023,Mumbai
+Anjali Sharma,Amazon,Data Science,23.39,2023,Pune
+Varun Chauhan,Google,Cyber Security,14.88,2024,Hyderabad
+Anjali Pandey,Accenture,Software Engineering,21.52,2024,Delhi
+Nikita Jain,Wipro,Software Engineering,14.46,2023,Pune
+Priya Bansal,TCS,Web Development,16.72,2024,Hyderabad
+Simran Agarwal,Amazon,AI/ML,4.96,2022,Delhi
+Neha Chauhan,Infosys,Software Engineering,19.62,2023,Mumbai
+Nitin Tiwari,Capgemini,Cyber Security,5.81,2024,Mumbai
+Harsh Singh,Cognizant,Web Development,21.17,2023,Mumbai
+Harsh Bansal,Google,Web Development,20.2,2022,Mumbai
+Harsh Verma,Microsoft,Cyber Security,18.59,2023,Bangalore
+Sakshi Kapoor,Cognizant,AI/ML,3.8,2023,Pune
+Deepak Mishra,Infosys,Cyber Security,9.67,2023,Pune
+Priya Malhotra,Capgemini,AI/ML,8.79,2023,Bangalore
+Ritika Patel,Infosys,Cyber Security,10.92,2022,Hyderabad
+Rahul Srivastava,Accenture,Cyber Security,4.93,2023,Hyderabad
+Payal Joshi,TCS,Data Science,23.61,2023,Mumbai
+Neha Srivastava,Google,Web Development,15.18,2024,Delhi
+Sakshi Saxena,HCL,Cyber Security,9.72,2023,Hyderabad
+Simran Yadav,TCS,Cyber Security,11.73,2024,Delhi
+Deepak Kumar,HCL,Software Engineering,12.84,2022,Pune
+Yash Malhotra,Capgemini,Web Development,16.21,2022,Delhi
+Ritika Mehta,Amazon,Software Engineering,14.34,2022,Pune
+Vivek Kapoor,Microsoft,Web Development,23.23,2022,Bangalore
+Komal Joshi,Wipro,Software Engineering,13.93,2024,Bangalore
+Shreya Srivastava,TCS,Cyber Security,24.83,2023,Mumbai
+Payal Bansal,Google,Cyber Security,21.73,2022,Hyderabad
+Vikas Patel,Infosys,Data Science,7.59,2023,Mumbai
+Nitin Agarwal,Google,Software Engineering,23.47,2024,Pune
+Payal Gupta,Capgemini,AI/ML,5.56,2024,Mumbai
+Vikas Saxena,HCL,Data Science,20.98,2024,Delhi
+Pooja Saxena,Infosys,Software Engineering,11.37,2022,Pune
+Anjali Tiwari,Wipro,Software Engineering,22.32,2023,Bangalore
+Aditya Pandey,Wipro,Data Science,22.1,2023,Hyderabad
+Arjun Sharma,TCS,Cyber Security,20.73,2023,Pune
+Manish Patel,Capgemini,Software Engineering,20.38,2024,Pune
+Rohit Joshi,Amazon,Cyber Security,9.7,2022,Delhi
+Sneha Mishra,Capgemini,Data Science,4.78,2024,Hyderabad
+Harsh Mehta,HCL,Cyber Security,11.87,2024,Bangalore
+Arjun Mehta,Google,Web Development,6.82,2023,Pune
+Tanya Tiwari,Wipro,AI/ML,18.29,2024,Pune
+Simran Mehta,Google,Software Engineering,10.61,2023,Delhi
+Saurabh Sharma,Google,AI/ML,24.46,2022,Mumbai
+Kavita Jain,Google,Cyber Security,17.1,2023,Bangalore
+Priya Agarwal,Wipro,Software Engineering,21.09,2022,Hyderabad
+Yash Srivastava,Cognizant,Cyber Security,5.92,2023,Pune
+Manish Kapoor,Accenture,Web Development,21.96,2024,Pune
+Komal Agarwal,HCL,Data Science,23.3,2024,Bangalore
+Simran Joshi,Cognizant,Software Engineering,13.72,2022,Mumbai
+Ritika Joshi,HCL,Web Development,16.34,2022,Pune
+Shreya Sharma,Infosys,Web Development,19.83,2022,Bangalore
+Priya Chauhan,Capgemini,Software Engineering,6.85,2023,Delhi
+Pooja Pandey,Capgemini,Cyber Security,14.06,2023,Mumbai
+Simran Agarwal,Microsoft,Web Development,11.77,2022,Hyderabad
+Kiran Bansal,Capgemini,AI/ML,6.22,2024,Pune
+Sakshi Joshi,Wipro,Web Development,11.09,2023,Bangalore
+Saurabh Malhotra,Amazon,Cyber Security,4.5,2023,Delhi
+Sakshi Srivastava,TCS,Cyber Security,3.57,2023,Hyderabad
+Yash Kapoor,Microsoft,AI/ML,5.97,2022,Bangalore
+Arjun Mishra,TCS,Web Development,24.19,2022,Bangalore
+Simran Saxena,HCL,Cyber Security,15.09,2022,Hyderabad
+Vikas Chauhan,TCS,Software Engineering,24.25,2022,Delhi
+Vikas Agarwal,TCS,Data Science,12.51,2022,Delhi
+Neha Jain,Microsoft,Data Science,9.86,2024,Mumbai
+Arjun Singh,Infosys,Data Science,14.14,2024,Pune
+Yash Kapoor,Google,Web Development,12.67,2022,Hyderabad
+Komal Kumar,Capgemini,AI/ML,5.32,2023,Hyderabad
+Sneha Jain,Capgemini,Cyber Security,17.1,2022,Hyderabad
+Yash Joshi,Wipro,Software Engineering,7.75,2024,Delhi
+Vikas Bansal,Microsoft,Software Engineering,16.63,2024,Pune
+Komal Malhotra,Wipro,Web Development,17.3,2023,Mumbai
+Vivek Chauhan,Amazon,Data Science,6.34,2024,Bangalore
+Neha Jain,Amazon,Web Development,4.35,2022,Bangalore
+Kiran Agarwal,Wipro,AI/ML,20.18,2023,Hyderabad
+Sakshi Kumar,Microsoft,AI/ML,13.12,2022,Pune
+Kiran Sharma,Wipro,Cyber Security,4.28,2022,Delhi
+Simran Kapoor,Capgemini,Cyber Security,24.89,2023,Pune
+Ankit Mehta,Cognizant,AI/ML,4.27,2022,Pune
+Amit Verma,Accenture,AI/ML,18.29,2024,Delhi
+Saurabh Chauhan,TCS,AI/ML,24.64,2022,Hyderabad
+Simran Yadav,Accenture,Web Development,8.26,2023,Pune
+Ritika Joshi,Microsoft,AI/ML,6.13,2023,Bangalore
+Neha Sharma,Accenture,Software Engineering,5.67,2023,Delhi
+Anjali Chauhan,Amazon,Data Science,9.67,2022,Mumbai
+Manish Joshi,HCL,AI/ML,5.22,2023,Hyderabad
+Shreya Patel,TCS,Data Science,18.23,2023,Delhi
+Rohit Verma,Google,Web Development,4.37,2022,Mumbai
+Vikas Joshi,Microsoft,Data Science,14.21,2024,Mumbai
+Neha Gupta,TCS,Web Development,24.93,2022,Pune
+Nikita Joshi,Accenture,Software Engineering,20.91,2023,Pune
+Priya Bansal,Amazon,Web Development,16.53,2023,Pune
+Ritika Verma,Infosys,Web Development,9.74,2022,Delhi
+Ankit Yadav,Cognizant,Cyber Security,16.73,2024,Delhi
+Harsh Bansal,Google,AI/ML,14.59,2023,Hyderabad
+Kiran Gupta,Cognizant,AI/ML,12.37,2023,Pune
+Pooja Singh,TCS,Software Engineering,5.88,2023,Mumbai
+Saurabh Srivastava,Amazon,Software Engineering,22.51,2022,Bangalore
+Vivek Tiwari,Amazon,AI/ML,12.9,2023,Hyderabad
+Harsh Tiwari,Accenture,Cyber Security,7.28,2024,Delhi
+Pooja Malhotra,Capgemini,AI/ML,11.09,2023,Hyderabad
+Nikita Saxena,Accenture,Cyber Security,12.11,2023,Hyderabad
+Varun Saxena,Capgemini,Software Engineering,21.21,2024,Hyderabad
+Kiran Bansal,Capgemini,Data Science,19.14,2023,Hyderabad
+Deepak Chauhan,Google,Software Engineering,19.92,2022,Bangalore
+Anjali Tiwari,Accenture,Software Engineering,3.24,2022,Pune
+Amit Tiwari,Infosys,Web Development,12.16,2022,Mumbai
+Yash Singh,Wipro,Web Development,13.59,2024,Hyderabad
+Komal Jain,Wipro,Web Development,3.42,2023,Hyderabad
+Ritika Jain,Accenture,Web Development,8.72,2022,Hyderabad
+Vikas Gupta,Accenture,Cyber Security,19.73,2024,Pune
+Rohit Agarwal,Cognizant,AI/ML,6.02,2023,Delhi
+Rohit Kapoor,Google,Data Science,14.78,2024,Delhi
+Priya Kumar,Accenture,Software Engineering,7.73,2022,Bangalore
+Rahul Srivastava,Cognizant,Cyber Security,3.27,2022,Delhi
+Shreya Tiwari,Capgemini,Data Science,8.31,2022,Hyderabad
+Manish Chauhan,Amazon,Cyber Security,24.47,2024,Hyderabad
+Amit Agarwal,Amazon,Cyber Security,20.63,2024,Hyderabad
+Kiran Chauhan,Capgemini,Software Engineering,24.11,2022,Bangalore
+Simran Saxena,Microsoft,AI/ML,13.73,2024,Hyderabad
+Priya Agarwal,Cognizant,Web Development,5.41,2022,Delhi
+Varun Mehta,Cognizant,AI/ML,15.06,2022,Pune
+Harsh Bansal,Capgemini,Software Engineering,13.0,2023,Pune
+Aditya Jain,Infosys,Software Engineering,21.58,2024,Mumbai
+Deepak Singh,HCL,Software Engineering,5.16,2022,Delhi
+Saurabh Agarwal,TCS,Data Science,13.74,2022,Hyderabad
+Ritika Yadav,Capgemini,AI/ML,6.3,2024,Pune
+Varun Mehta,Accenture,AI/ML,10.14,2023,Delhi
+Payal Yadav,Accenture,Cyber Security,19.22,2023,Pune
+Priya Verma,Google,Cyber Security,13.47,2022,Hyderabad
+Rohit Chauhan,Capgemini,Cyber Security,11.27,2024,Pune
+Vivek Bansal,Google,Software Engineering,11.68,2023,Mumbai
+Varun Chauhan,Capgemini,AI/ML,13.11,2024,Mumbai
+Shreya Singh,Cognizant,Software Engineering,20.27,2024,Pune
+Shreya Chauhan,TCS,Data Science,22.63,2022,Delhi
+Simran Pandey,Cognizant,Cyber Security,24.02,2023,Delhi
+Vikas Malhotra,HCL,Software Engineering,20.31,2022,Delhi
+Saurabh Joshi,Amazon,Software Engineering,9.94,2023,Pune
+Shreya Gupta,Wipro,Data Science,18.14,2023,Delhi
+Vivek Verma,Capgemini,Web Development,12.63,2023,Hyderabad
+Tanya Srivastava,HCL,AI/ML,8.6,2023,Mumbai
+Yash Patel,Amazon,Web Development,21.5,2023,Hyderabad
+Vivek Mehta,Microsoft,Cyber Security,3.85,2024,Delhi
+Rahul Gupta,TCS,Software Engineering,22.84,2022,Hyderabad
+Pooja Bansal,Google,Data Science,13.15,2024,Delhi
+Anjali Sharma,Google,Data Science,17.02,2023,Pune
+Komal Mehta,Cognizant,AI/ML,17.51,2022,Hyderabad
+Anjali Verma,Accenture,Web Development,22.69,2023,Pune
+Komal Kumar,Amazon,AI/ML,17.01,2022,Pune
+Manish Malhotra,Microsoft,Software Engineering,16.51,2024,Bangalore
